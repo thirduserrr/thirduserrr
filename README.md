@@ -1,30 +1,34 @@
-# Hi Im Wan
+# Hi, I'm Wan
 
-Building modern web experiences and practical digital products.  
-Focused on clean design, solid engineering, and projects that actually ship.
+Developer and founder of Axion, focused on building modern web experiences, practical applications, and performance-focused software.
+
+I enjoy turning ideas into products through clean design, solid engineering, and continuous improvement.
 
 ## What I Do
-- Frontend & backend development  
-- UI-focused website builds  
-- App creation for startups and small teams  
-- Product planning and execution  
+- Full-stack development
+- Frontend development and UI design
+- Software and application development
+- Product development
 
-# What I use
-Vs Code
-Python
-Typescript
-Javascript
+## Tech Stack
+- **Languages:** Python, TypeScript, JavaScript
+- **Tools:** Visual Studio Code, Git, GitHub
 
-## About Eyora Inc
-Eyora Inc is a small, fast-moving studio creating websites, apps, and tools with a focus on clarity, speed, and real-world use.
+## About Axion
+Axion is a PC optimization project focused on helping gamers improve system performance through practical Windows tweaks, gaming optimizations, and easy-to-use software.
 
-# Projects
-personal use projects
+## Projects
+- **Axion Tweaks** — PC optimization software and community
+  - [Discord Server](https://discord.gg/PFuVXFDKdr)
+- **Axion Macro** — Gaming macro software
+- **Personal Website** — [Scarss.xyz](https://scarss.xyz)
 
 ## Currently
-Collaborating with developers, expanding Eyora’s project lineup, and refining new product ideas.
+- Developing and expanding Axion
+- Building new software and applications
+- Exploring new technologies
+- Improving my development skills
 
 ## Contact
-Email : wancodes@proton.me
-Twitter: https://twitter.com/wandevs
-Discord: 0ywo
+- **Email:** wancodes@proton.me
+- **Discord:** `wanxq.`
